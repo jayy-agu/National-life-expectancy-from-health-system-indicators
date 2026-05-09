@@ -4,7 +4,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?style=flat-square&logo=python)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-orange?style=flat-square&logo=scikit-learn)
-![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 ---
 
@@ -236,22 +235,6 @@ life-expectancy-predictor/
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## Future Work
-
-- [ ] Add SHAP values for interaction-level explainability
-- [ ] Add confidence intervals via quantile regression
-- [ ] Incorporate governance and conflict indices as features
-- [ ] Build a simple Streamlit dashboard for policy simulation
-- [ ] Pin library versions in `requirements.txt`
-
----
-
-## License
-
-MIT License. See `LICENSE` for details.
 
 ---
 
